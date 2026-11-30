@@ -1,11 +1,11 @@
 import "./style/Card.css";
-function Card(courseDetails) {
+function Card({ title = "null", lessons = 0, price = 10 }) {
   return (
     <>
       <div className="course-card">
-        <p>Course Name Is: {courseDetails.title}</p>
-        <p>Course Lesssons Number Is: {courseDetails.lessons}</p>
-        <p>Price Is: {courseDetails.price}</p>
+        <p>Course Name Is: {title}</p>
+        <p>Course Lesssons Number Is: {lessons}</p>
+        <p>Price Is: {price}</p>
       </div>
     </>
   );

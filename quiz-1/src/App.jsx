@@ -17,9 +17,9 @@ function App() {
           <Card title="Github" lessons={25} price={20} />
           <Card title="TypeScript" lessons={40} price={30} />
           <Card title="Gulpjs" lessons={20} price={15} />
+          <Card />
         </div>
       </main>
-
       <Footer />
     </>
   );
