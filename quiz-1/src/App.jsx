@@ -4,26 +4,22 @@ import Card from "./layout/Card";
 import Footer from "./layout/Footer";
 
 function App() {
-  const cssCourse = {
-    title: "css",
-    lessons: 50,
-    price: 20,
-  };
-  const htmlCourse = {
-    title: "html",
-    lessons: 30,
-    price: 15,
-  };
   return (
     <>
       <Header />
       <main>
-        <Card {...htmlCourse} duration={20}>
-          <a href="https://www.w3schools.com/html/">HTML</a>
-        </Card>
         <div className="courses" id="courses">
-          <Card {...cssCourse} duration={40}>
-            <a href="https://www.w3schools.com/css/">CSS</a>
+          <Card title="html" lessons={10} price={40}>
+            <p>has challange</p>
+          </Card>
+          <Card title="css" lessons={20} price={50}>
+            <p>has no challange</p>
+          </Card>
+          <Card title="js" lessons={30} price={60}>
+            <p>has challange</p>
+          </Card>{" "}
+          <Card >
+            <p>has challange</p>
           </Card>
         </div>
       </main>

@@ -1,14 +1,27 @@
 import "./style/Card.css";
-function Card({ title = "unknown", lessons = 60, price = 10, children }) {
-  // const { title = "unknown", lessons = 60, price = 10 } = courseData;
-  console.log(children);
-
+function Card({ title, lessons, price, children }) {
+  // let newTitle;
+  // let newLessons;
+  // let newPrice;
+  // if (title === undefined || lessons === undefined || price === undefined) {
+  //   newTitle = "No Title";
+  //   newLessons = 0;
+  //   newPrice = "free";
+  // } else {
+  //   newTitle = title;
+  //   newLessons = lessons;
+  //   newPrice = price;
+  // }
+  //
   return (
     <>
       <div className="course-card">
-        <p>Course Name Is: {title}</p>
-        <p>Course Lesssons Number Is: {lessons}</p>
-        <p>Price Is: {price}</p>
+        {/* <p>Course Name Is: {newTitle}</p> */}
+        <p>Course Name Is: {title === undefined ? "No Title" : title}</p>
+        {/* <p>Course Lesssons Number Is: {newLessons}</p> */}
+        <p>Course Lesssons Number Is: {lessons === undefined ? "0" : lessons}</p>
+        {/* <p>Price Is: {newPrice}</p> */}
+        <p>Price Is: {price === undefined ? "free" : price}</p>
         <h2>{children}</h2>
       </div>
     </>
